@@ -1,0 +1,27 @@
+{
+  "name": "part3",
+  "version": "1.0.0",
+  "description": "React part3",
+  "scripts": {
+    "start": "parcel index.html",
+    "built": "parcel built index.html",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MohdFaiz-01/React.git"
+  },
+  "author": "Faiz",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MohdFaiz-01/React/issues"
+  },
+  "homepage": "https://github.com/MohdFaiz-01/React#readme",
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  }
+}
